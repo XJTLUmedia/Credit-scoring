@@ -1,0 +1,5 @@
+{
+  "name": "ML Credit Scoring Pipeline Assistant",
+  "description": "An interactive web application that guides users through the end-to-end machine learning workflow for building, evaluating, and deploying a credit scoring model. It provides code snippets, visualizations, and AI-powered dataset suggestions.",
+  "requestFramePermissions": []
+}
